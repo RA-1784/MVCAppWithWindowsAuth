@@ -1,0 +1,10 @@
+﻿
+@{
+    ViewBag.Title = " Staff -Help Page";
+}
+
+<h2> Staff Help Page</h2>
+<h3>This page is accessbile to everyone</h3>
+<h4>Current User:@HttpContext.Current.User.Identity.Name</h4>
+Back to site @Html.ActionLink("home page", "Index", "Home")
+

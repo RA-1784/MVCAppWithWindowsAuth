@@ -1,0 +1,9 @@
+﻿
+@{
+    ViewBag.Title = " Staff -Home Page";
+}
+
+<h2> Staff Home Page</h2>
+<h3>This age accessbile to only to Staff Members.</h3>
+<h4>Curent User:@HttpContext.Current.User.Identity.Name</h4>
+Back to site @Html.ActionLink("home Page","Index","Home")

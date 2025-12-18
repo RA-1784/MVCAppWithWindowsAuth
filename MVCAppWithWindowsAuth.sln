@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVCAppWithWindowsAuth", "MVCAppWithWindowsAuth\MVCAppWithWindowsAuth.csproj", "{ECE3030E-2580-47F9-80F1-E6396BA8DCD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ECE3030E-2580-47F9-80F1-E6396BA8DCD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECE3030E-2580-47F9-80F1-E6396BA8DCD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECE3030E-2580-47F9-80F1-E6396BA8DCD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECE3030E-2580-47F9-80F1-E6396BA8DCD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55915A1B-EBA9-46B9-B432-C2FFD35FA763}
+	EndGlobalSection
+EndGlobal

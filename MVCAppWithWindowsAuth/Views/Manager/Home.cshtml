@@ -1,0 +1,11 @@
+﻿
+@{
+    ViewBag.Title = "Manager-Home Page ";
+}
+
+<h2>Managers Home Page</h2>
+<h3>This page is accessbile to only Managers</h3>
+<h4>Current User:@HttpContext.Current.User.Identity.Name</h4>
+<br />
+Back to Site @Html.ActionLink("Home Page", "Index", "Home")
+
